@@ -1,5 +1,3 @@
-# Todo
-
 Ideas for future improvement:
 
 * Unmark elements that no longer need a particular data attribute during
