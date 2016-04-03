@@ -1,5 +1,7 @@
 Ideas for future improvement:
 
+* Fix what is causing equations to distort on Wikipedia.
+  Example: https://en.wikipedia.org/wiki/Color_difference.
 * Unmark elements that no longer need a particular data attribute during
   the re-marking process.
 * Make disabled elements stand out somehow.
