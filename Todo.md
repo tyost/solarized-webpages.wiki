@@ -1,5 +1,6 @@
 Ideas for future improvement:
 
+* Rewrite in multiple TypeScript files and compile to a single JavaScript file.
 * Fix what is causing equations to distort on Wikipedia.
   Example: https://en.wikipedia.org/wiki/Color_difference.
 * Unmark elements that no longer need a particular data attribute during
