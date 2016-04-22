@@ -1,10 +1,10 @@
 Ideas for future improvement:
 
-# Architecture
+## Architecture
 
 * Rewrite in multiple TypeScript files and compile to a single JavaScript file.
 
-# Backgrounds
+## Backgrounds
 
 * Horizontal rule (hr) elements are made invisible on some websites?
 * CSS Pseudo-elements do not have their backgrounds adjusted currently.
@@ -14,28 +14,28 @@ Ideas for future improvement:
 * Unmark elements that no longer need a particular data attribute during
   the re-marking process.
 
-# Bugs (uncategorized)
+## Bugs (uncategorized)
 
 * Fix whatever bug in increaseAllSpecificity caused "html body" to fail while
   just "body" worked.
 * Fix what is causing equations to distort on Wikipedia.
   Example: https://en.wikipedia.org/wiki/Color_difference.
 
-# Configuration
+## Configuration
 
 * Add alternate configuration page URL that works in Tampermonkey (Chrome).
   For example: chrome://settings/solarized-config
 * Setting to compensate for changes in screen color
   temperature (e.g. f.lux).
 
-# Contrast
+## Contrast
 
 * Elements that fail a color contrast test against
   their backgrounds should be adjusted.
   Images may need recolored.
 * The text cursor sometimes blends in with the background color.
 
-# Highlights
+## Highlights
 
 * Highlight elements with focus (probably a box-shadow set to a highlight color).
 * Make disabled elements stand out somehow.
@@ -55,7 +55,7 @@ Ideas for future improvement:
     * Articles (e.g. a, an, the) - they should be de-emphasized?
     * Common English phrases (e.g. not only / but also)
 
-# Images
+## Images
 
 * Process bright images. For example, images with a significant amount
   of surrounding background color in them (often white) could have that
