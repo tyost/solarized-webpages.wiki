@@ -7,6 +7,8 @@ Ideas for future improvement:
 ## Backgrounds
 
 * Horizontal rule (hr) elements are made invisible on some websites?
+* getPropertyCSSValue() may be deprecated. Do we have a replacement?
+  See: https://developer.mozilla.org/en-US/docs/Web/API/CSSStyleDeclaration
 * CSS Pseudo-elements do not have their backgrounds adjusted currently.
   Can we include them in our search for elements with background colors and
   set a new data attribute with a value of a list of pseudo-elements with
